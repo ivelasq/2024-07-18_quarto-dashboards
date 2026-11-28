@@ -1384,7 +1384,7 @@ plotOutput("variablePlot")
 
 output$variablePlot <- renderPlot({
   yVar <- mtcars[[input$variableChoice]]
-  plot(mtcars$index, yVar)
+  plot(yVar)
 })
 ```
 ````
@@ -1437,7 +1437,7 @@ plotOutput("variablePlot")
 
 output$variablePlot <- renderPlot({
   yVar <- mtcars[[input$variableChoice]]
-  plot(mtcars$index, yVar)
+  plot(yVar)
 })
 ```
 ````
@@ -1502,7 +1502,7 @@ plotOutput("variablePlot")
 
 output$variablePlot <- renderPlot({
   yVar <- mtcars[[input$variableChoice]]
-  plot(mtcars$index, yVar)
+  plot(yVar)
 })
 ```
 ````
@@ -1557,7 +1557,7 @@ plotOutput("variablePlot")
 
 output$variablePlot <- renderPlot({
   yVar <- mtcars[[input$variableChoice]]
-  plot(mtcars$index, yVar)
+  plot(yVar)
 })
 ```
 ````
@@ -1620,7 +1620,7 @@ plotOutput("variablePlot")
 
 output$variablePlot <- renderPlot({
   yVar <- mtcars[[input$variableChoice]]
-  plot(mtcars$index, yVar)
+  plot(yVar)
 })
 ```
 ````
